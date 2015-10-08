@@ -1,4 +1,4 @@
 # Captain's Log
 
 
-[Draft Misson Statement](mission-statement)
+[Draft Misson Statement](Mission-Statement)
