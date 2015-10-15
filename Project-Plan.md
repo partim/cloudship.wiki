@@ -10,7 +10,7 @@
  * IMAP server
 * Jabber
 * File syncing
-* Meta services
+* Anchoring
  * UPnP
  * Dynamic DNS and zone update
- * Cloud Update
+* Cloud Update
