@@ -2,6 +2,6 @@ With the emergence of a world of always-connected mobile devices, cloud services
 
 On the other hand, the bandwidth and reliability of private Internet access has reached a level that makes it quite practical to store data in your own home, thereby retaining full control over both the data's physical storage location and the software used to process it and exploiting the sanctity of the home enshrined in many jurisdictions.
 
-While the components--hardware, software, and protocols for communication--establishing a setup that stores the data, allows access from mobile devices and provides for communication with others is a cumbersome endeavor that requires a high degree of technical knowledge and the willingness to suffer through endless sessions of trial and error.
+While the components—hardware, software, and protocols for communication—establishing a setup that stores the data, allows access from mobile devices and provides for communication with others is a cumbersome endeavor that requires a high degree of technical knowledge and the willingness to suffer through endless sessions of trial and error.
 
 _Cloudship_ will remedy this situation by providing a single, easy to install package delivering data storage and communication services based on existing open protocols, making it possible for normal people to regain control over their data and communicating with others online in a secure and private manner.
