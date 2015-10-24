@@ -1,5 +1,13 @@
 This page collects information about services Cloudship could provide.
 
+For each service, it also lists the relevant protocols. These are
+separated into *server protocols* for protocols that Cloudship will use to
+speak to the outside world, *client protocols* for protocols that
+Cloudship will use to communicate to client software of its users, and
+*associated protocols* which it uses to collect information from other
+services its users may be using.
+
+
 # Communication Services
 
 
@@ -41,7 +49,9 @@ any of the addresses for this account is used in outgoing mail, the
 message is routed through that service. Transparent encryption can be
 used for these services as well.
 
-Protocols: SMTP, IMAP, POP (as client for associated accounts)
+* Server Protocols: SMTP
+* Client Protocols: IMAP
+* Associated Protocols: IMAP, POP
 
 
 ## Instant Messaging
@@ -66,24 +76,56 @@ easier to come up with something new.
 Much like email, Cloudship can retain the chat protocols and make them
 searchable.
 
+* Server Protocols: XMPP
+* Client Protocols: XMPP
+* Assoicated Protocols: SIP (primarily for calling), proprietary protocols
+
 
 ## Contact Management
 
-Management of a user’s contacts is an important feature, for the users
-themselves but also as a foundation for improving other services.  For
-instance, whether a user repeatedly has been communicating with someone is
-a good indicator for rating email messages.
+Contact management at its most basic provides the basis for synchronizing
+the address books on a user’s various devices. However, in a service that
+integrates many forms of communication, there is many opportunities to go
+beyond such a basic service.
+
+On the one hand curating a user’s contacts can be improved. Since
+Cloudship see most of a user’s communication, it can automatically add
+entries, add addresses to entries, etc. Obviously, this needs some care to
+make sure automated entries are correct. There may be some rating
+reflecting the likelihood that an address is indeed correct. Such rating
+can be applied to manually added entries, too, depending on the frequency
+of communication with that address and the address’s owner.
+
+
+* Client Protocols: CardDAV
 
 
 ## Social Network
 
-* provide a timeline of posts
- * accessible publicly or only for certain people
- * other people can comment or like or whatnot
-* curate a news feed from other people’s timelines and other sources
-* technically: Atom feeds with access control slapped on
- * needs identity (see contact management above)
- * probably a good idea to provide cloud caching for the timeline
+Social networking currently happens exclusively through walled garden
+providers. However, it as become a very important communication tool for
+loosely connected groups of people, so it seems to be worthwhile to try to
+offer an open, provider-independent alternative.
+
+Social networking services generally provide a user with a means to write
+rich-media posts and publish them. Other users can comment on these posts
+either in the form of posts of their own or with simple utterances of
+their feeling toward the post, known differently as favourites, likes, +1,
+or similar.
+
+In order to manage the chaos of all these posts, users are provided with
+collections of posts based on a set of other users. Originally really just
+a timeline of these posts, most services now try to both filter out
+irrelevant posts or mix in additional, relevant posts from people outside
+the selected set. These work to varying degrees.
+
+Finally, because posts can be of a rather private nature, visibility can
+be limited to certain users.
+
+No standard protocols for such a service exist currently. There are
+standard components that such a protocol can be built on, such as Atom
+feeds, but some work needs to be done to specify the actual protocol.
+Cloudship provides a good vehicle for developing this.
 
 
 # Data Storage Services
